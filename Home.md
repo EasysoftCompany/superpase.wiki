@@ -14,7 +14,7 @@
 >2. AdobeReader o similar para visualizar PDF
 >3. Placa **Arduino Mega 2600* y módulos conectados según el manual
 
-**Recomendado*
+>**Recomendado*
 
 ## Placa Arduino y Modulos
 
